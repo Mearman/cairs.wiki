@@ -16,8 +16,8 @@
 AIR/CIR share: `lit`, `ref`, `var`, `call`, `if`, `let`, `airRef`, `predicate`; CIR adds `lambda`, `callExpr`, `fix`.
 
 ## Layer schemas (absolute links)
-- AIR: https://github.com/Mearman/cairs/blob/main/air.schema.json
-- CIR: https://github.com/Mearman/cairs/blob/main/cir.schema.json
-- EIR: https://github.com/Mearman/cairs/blob/main/eir.schema.json
-- PIR: https://github.com/Mearman/cairs/blob/main/pir.schema.json
-- LIR: https://github.com/Mearman/cairs/blob/main/lir.schema.json
+- AIR: https://github.com/Mearman/SPIRAL/blob/main/air.schema.json
+- CIR: https://github.com/Mearman/SPIRAL/blob/main/cir.schema.json
+- EIR: https://github.com/Mearman/SPIRAL/blob/main/eir.schema.json
+- PIR: https://github.com/Mearman/SPIRAL/blob/main/pir.schema.json
+- LIR: https://github.com/Mearman/SPIRAL/blob/main/lir.schema.json

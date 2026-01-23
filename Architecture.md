@@ -1,6 +1,6 @@
 # Architecture
 
-CAIRS layers (all support expression nodes and CFG block nodes as hybrids):
+SPIRAL layers (all support expression nodes and CFG block nodes as hybrids):
 - **AIR** — Algebraic IR: pure, declarative expressions (no lambdas/recursion)
 - **CIR** — Computational IR: extends AIR with lambdas, recursion, fixpoints
 - **EIR** — Execution IR: expression-based, adds sequencing, mutation, loops, effects

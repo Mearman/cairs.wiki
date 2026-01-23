@@ -1,9 +1,9 @@
 # 4. System Architecture
 
-CAIRS is a layered system:
+SPIRAL is a layered system:
 
 ```
-CAIRS
+SPIRAL
  ├── AIR  (Algebraic IR)
  ├── CIR  (Computational IR)
  ├── EIR  (Execution IR)

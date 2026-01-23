@@ -6,7 +6,7 @@ The key words **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY** ar
 ## 2.2 Terminology
 | Term | Definition |
 | --- | --- |
-| **CAIRS** | Computational Algebraic & Iterative Representation System |
+| **SPIRAL** | Stratified Progressive Intermediate Representation Architecture Language |
 | **AIR** | Algebraic Intermediate Representation |
 | **CIR** | Computational Intermediate Representation |
 | **EIR** | Execution Intermediate Representation |

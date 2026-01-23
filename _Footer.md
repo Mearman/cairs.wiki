@@ -1,2 +1,2 @@
 ---
-https://github.com/Mearman/cairs/wiki
+https://github.com/Mearman/SPIRAL/wiki

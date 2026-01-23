@@ -1,6 +1,6 @@
-# CAIRS wiki
+# SPIRAL wiki
 
-CAIRS (Computational Algebraic & Iterative Representation System) is a JSON-first intermediate representation for mathematical and logical computation across AIR, CIR, EIR, PIR, and LIR. All layers support expression and CFG block (hybrid) forms.
+SPIRAL (Stratified Progressive Intermediate Representation Architecture Language) is a JSON-first intermediate representation for mathematical and logical computation across AIR, CIR, EIR, PIR, and LIR. All layers support expression and CFG block (hybrid) forms.
 
 ## Start here
 - **Quick start**: install/build/test and run examples — see [Quick-Start](Quick-Start).

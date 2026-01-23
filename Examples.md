@@ -1,20 +1,20 @@
 # Examples and learning path
 
 ## Representative examples (absolute links)
-- AIR: https://github.com/Mearman/cairs/blob/main/examples/air/basics/arithmetic/arithmetic.air.json
-- CIR: https://github.com/Mearman/cairs/blob/main/examples/cir/algorithms/factorial/factorial.cir.json
-- EIR: https://github.com/Mearman/cairs/blob/main/examples/eir/interactive/add-two-ints/add-two-ints.eir.json
-- PIR: https://github.com/Mearman/cairs/blob/main/examples/pir/async/spawn-await/spawn-await.pir.json
-- LIR: https://github.com/Mearman/cairs/blob/main/examples/lir/control-flow/while-cfg/while-cfg.lir.json
-- Hybrid: https://github.com/Mearman/cairs/blob/main/examples/hybrid/basics/max-value/max-value.cir.json
+- AIR: https://github.com/Mearman/SPIRAL/blob/main/examples/air/basics/arithmetic/arithmetic.air.json
+- CIR: https://github.com/Mearman/SPIRAL/blob/main/examples/cir/algorithms/factorial/factorial.cir.json
+- EIR: https://github.com/Mearman/SPIRAL/blob/main/examples/eir/interactive/add-two-ints/add-two-ints.eir.json
+- PIR: https://github.com/Mearman/SPIRAL/blob/main/examples/pir/async/spawn-await/spawn-await.pir.json
+- LIR: https://github.com/Mearman/SPIRAL/blob/main/examples/lir/control-flow/while-cfg/while-cfg.lir.json
+- Hybrid: https://github.com/Mearman/SPIRAL/blob/main/examples/hybrid/basics/max-value/max-value.cir.json
 
 ## Per-layer quick picks
-- AIR: arithmetic • simple-if — https://github.com/Mearman/cairs/blob/main/examples/air/basics/arithmetic/arithmetic.air.json | https://github.com/Mearman/cairs/blob/main/examples/air/control-flow/simple-if.air.json
-- CIR: factorial • gcd — https://github.com/Mearman/cairs/blob/main/examples/cir/algorithms/factorial/factorial.cir.json | https://github.com/Mearman/cairs/blob/main/examples/cir/algorithms/gcd/gcd.cir.json
-- EIR: while-loop • factorial — https://github.com/Mearman/cairs/blob/main/examples/eir/loops/while-loop/while-loop.eir.json | https://github.com/Mearman/cairs/blob/main/examples/eir/algorithms/factorial/factorial.eir.json
-- PIR: spawn-await • timeout-select — https://github.com/Mearman/cairs/blob/main/examples/pir/async/spawn-await/spawn-await.pir.json | https://github.com/Mearman/cairs/blob/main/examples/pir/async/timeout-select/timeout-select.pir.json
-- LIR: while-cfg • straight-line — https://github.com/Mearman/cairs/blob/main/examples/lir/control-flow/while-cfg/while-cfg.lir.json | https://github.com/Mearman/cairs/blob/main/examples/lir/basics/straight-line/straight-line.lir.json
-- Hybrid: max-value • double-value — https://github.com/Mearman/cairs/blob/main/examples/hybrid/basics/max-value/max-value.cir.json | https://github.com/Mearman/cairs/blob/main/examples/hybrid/lir/basics/double-value/double-value.lir.json
+- AIR: arithmetic • simple-if — https://github.com/Mearman/SPIRAL/blob/main/examples/air/basics/arithmetic/arithmetic.air.json | https://github.com/Mearman/SPIRAL/blob/main/examples/air/control-flow/simple-if.air.json
+- CIR: factorial • gcd — https://github.com/Mearman/SPIRAL/blob/main/examples/cir/algorithms/factorial/factorial.cir.json | https://github.com/Mearman/SPIRAL/blob/main/examples/cir/algorithms/gcd/gcd.cir.json
+- EIR: while-loop • factorial — https://github.com/Mearman/SPIRAL/blob/main/examples/eir/loops/while-loop/while-loop.eir.json | https://github.com/Mearman/SPIRAL/blob/main/examples/eir/algorithms/factorial/factorial.eir.json
+- PIR: spawn-await • timeout-select — https://github.com/Mearman/SPIRAL/blob/main/examples/pir/async/spawn-await/spawn-await.pir.json | https://github.com/Mearman/SPIRAL/blob/main/examples/pir/async/timeout-select/timeout-select.pir.json
+- LIR: while-cfg • straight-line — https://github.com/Mearman/SPIRAL/blob/main/examples/lir/control-flow/while-cfg/while-cfg.lir.json | https://github.com/Mearman/SPIRAL/blob/main/examples/lir/basics/straight-line/straight-line.lir.json
+- Hybrid: max-value • double-value — https://github.com/Mearman/SPIRAL/blob/main/examples/hybrid/basics/max-value/max-value.cir.json | https://github.com/Mearman/SPIRAL/blob/main/examples/hybrid/lir/basics/double-value/double-value.lir.json
 
 ## Learning path (ordered)
 1. AIR basics: `air/basics/literals.air.json`, `air/basics/arithmetic.air.json`, `air/control-flow/simple-if.air.json`

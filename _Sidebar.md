@@ -1,4 +1,4 @@
-# CAIRS wiki
+# SPIRAL wiki
 - [Home](Home)
 - [Quick Start](Quick-Start)
 - [Examples](Examples)

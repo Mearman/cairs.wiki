@@ -1,6 +1,6 @@
 # 1. Introduction
 
-CAIRS is a portable, JSON-first intermediate representation for mathematical and logical computation. It separates semantics from execution so documents can be validated, analysed, and executed (or code-generated) without binding to a single runtime.
+SPIRAL is a portable, JSON-first intermediate representation for mathematical and logical computation. It separates semantics from execution so documents can be validated, analysed, and executed (or code-generated) without binding to a single runtime.
 
 Who it’s for:
 - Language/runtime implementers wanting a stable IR across targets
